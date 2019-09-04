@@ -2,6 +2,11 @@
 * Edgar Riba
 * Dmytro Mishkin
 
+Sometimes:
+  * Gary Bradski
+  * Stefano Fabri
+  * Luis Ferraz
+
 ### Schedule
 * Meets every two Thursdays at 3pm Central European Time (CET) via Hangouts.
 
