@@ -3,6 +3,7 @@
 * Dmytro Mishkin
 
 Sometimes:
+  * Anna Petrovicheva
   * Gary Bradski
   * Stefano Fabri
   * Luis Ferraz
