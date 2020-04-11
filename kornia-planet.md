@@ -1,1 +1,0 @@
-# Kornia Planet
