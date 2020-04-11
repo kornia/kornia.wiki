@@ -2,6 +2,8 @@
 
 # Welcome to the kornia wiki!
 
+## [Kornia Ecosystem](https://github.com/kornia/kornia/wiki/Kornia-Ecosystem)
+
 ## Meeting notes
 
 Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/Meeting-Notes).
