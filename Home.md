@@ -1,11 +1,43 @@
 ![](https://github.com/kornia/kornia.github.io/raw/master/img/kornia_v1_4_l.png)
 
-# Welcome to the kornia wiki!
-
-## [Kornia Ecosystem](https://github.com/kornia/kornia/wiki/Kornia-Ecosystem)
+# Welcome to the planet Kornia:
 
 ## Meeting notes
 
 Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/Meeting-Notes).
 
+## Kornia Ecosystem
 
+### Supporting organizations:
+- [PyTorch (Ecosystem)](https://pytorch.org/ecosystem/)
+- [Computer Vision Center](http://www.cvc.uab.es/)
+- [OpenCV.org](https://opencv.org/)
+- [Open Source Vision Foundation](http://osvf.org)
+- [AWS Open Source](https://aws.amazon.com/opensource)
+
+### Contributors from:
+- [Computer Vision Center](http://www.cvc.uab.es/)
+- [Czech Technical University in Prague](https://www.cvut.cz/en)
+- [ElementAI](https://www.elementai.com/)
+- [Fast.ai](https://www.elementai.com/)
+- [Institut de Robòtica i Informàtica Industrial](https://www.iri.upc.edu/)
+- [Kognia Sports Intelligence](https://kogniasports.com/)
+- [Mila, Universite de Montreal](https://mila.quebec/)
+- [PyTorch-Lightning](https://pytorch-lightning.readthedocs.io/en/stable/)
+- [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/english/index.html)
+- [Xperience.ai](http://xperience.ai/)
+
+### Projects using Kornia:
+- [Optimizing Through Learned Errors for Accurate Sports Field Registration](https://github.com/vcg-uvic/sportsfield_release)
+- [RANSAC-Flow: generic two-stage image alignment](https://github.com/vcg-uvic/sportsfield_release)
+- [HardNet: Working hard to know your neighbor’s margins: Local descriptor learning loss](https://github.com/ducha-aiki/hardnet-in-fastai2-and-kornia)
+- [Model-based disentanglement of lens occlusions](https://arxiv.org/abs/2004.01071)
+- [Faster AutoAugment: Learning Augmentation Strategies using Backpropagation](https://arxiv.org/abs/1911.06987)
+- [DeLTra: Deep Light Transport for Projector-Camera Systems](https://arxiv.org/abs/2003.03040)
+
+### Kornia in education:
+- [Labs in computer vision course at Czech Technical University in Prague](https://cw.fel.cvut.cz/b192/courses/mpv/labs/1_intro/start)
+
+### News and resources:
+- [How a research scientist built Kornia: an open source differentiable library for PyTorch](https://medium.com/pytorch/how-a-research-scientist-built-kornia-an-open-source-differentiable-library-for-pytorch-16e2aa758bc8)
+- [Kornia Hackathon 2019](http://www.cvc.uab.es/outreach/?p=2485)
