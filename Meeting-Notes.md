@@ -1,6 +1,7 @@
 ### Leadership meeting
 * Edgar Riba
 * Dmytro Mishkin
+* Jian Shi
 
 Sometimes:
   * Anna Petrovicheva
