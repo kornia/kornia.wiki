@@ -34,6 +34,7 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [Model-based disentanglement of lens occlusions](https://arxiv.org/abs/2004.01071)
 - [Faster AutoAugment: Learning Augmentation Strategies using Backpropagation](https://arxiv.org/abs/1911.06987)
 - [DeLTra: Deep Light Transport for Projector-Camera Systems](https://arxiv.org/abs/2003.03040)
+- [DrQ: Data regularized Q](https://github.com/denisyarats/drq)
 
 ### Kornia in education:
 - [Labs in computer vision course at Czech Technical University in Prague](https://cw.fel.cvut.cz/b192/courses/mpv/labs/1_intro/start)
