@@ -39,6 +39,7 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 
 ### Kornia in education:
 - [Labs in computer vision course at Czech Technical University in Prague](https://cw.fel.cvut.cz/b192/courses/mpv/labs/1_intro/start)
+- [Video Tutorials in Turkish](https://www.youtube.com/playlist?list=PLrPKUEV0N1BR9mdolMmE5k_YqYoT6lXLq)
 
 ### News and resources:
 - [Differentiable Computer Vision: an introduction to kornia](https://www.youtube.com/watch?v=zltoYKu4ct0) - YouTube GDG Edgar's talk.
