@@ -28,6 +28,7 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [Xperience.ai](http://xperience.ai/)
 
 ### Projects using Kornia:
+- [Online Invariance Selectionfor Local Feature Descriptors](https://arxiv.org/pdf/2007.08988.pdf)
 - [Optimizing Through Learned Errors for Accurate Sports Field Registration](https://github.com/vcg-uvic/sportsfield_release)
 - [RANSAC-Flow: generic two-stage image alignment](https://github.com/vcg-uvic/sportsfield_release)
 - [HardNet: Working hard to know your neighbor’s margins: Local descriptor learning loss](https://github.com/ducha-aiki/hardnet-in-fastai2-and-kornia)
