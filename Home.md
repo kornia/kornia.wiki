@@ -37,6 +37,7 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [DeLTra: Deep Light Transport for Projector-Camera Systems](https://arxiv.org/abs/2003.03040)
 - [DrQ: Data regularized Q](https://github.com/denisyarats/drq)
 - [Extreme Consistency: Overcoming Annotation Scarcity and Domain Shifts](https://arxiv.org/abs/2004.11966)
+- [EllSeg: An Ellipse Segmentation Framework for Robust GazeTracking](https://arxiv.org/pdf/2007.09600.pdf)
 
 ### Kornia in education:
 - [Labs in computer vision course at Czech Technical University in Prague](https://cw.fel.cvut.cz/b192/courses/mpv/labs/1_intro/start)
