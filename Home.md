@@ -39,6 +39,7 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [Extreme Consistency: Overcoming Annotation Scarcity and Domain Shifts](https://arxiv.org/abs/2004.11966)
 - [EllSeg: An Ellipse Segmentation Framework for Robust GazeTracking](https://arxiv.org/pdf/2007.09600.pdf)
 - [Differentiable vision, graphics, and physics applied to machine learning](https://montrealrobotics.ca/diffcvgp/)
+- [Quaternionic keypoint description for multispectral imaging](https://dl.acm.org/doi/abs/10.1145/3411408.3411417)
 
 ### Kornia in education:
 - [Kornia Workshop](https://www.youtube.com/watch?v=kr1cR7P2AOY&t=3151s) - Robotics & AI Summer School 2020 (CSIC-IRI)
