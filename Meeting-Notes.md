@@ -4,10 +4,10 @@
 * Jian Shi
 
 Sometimes:
-  * Anna Petrovicheva
   * Gary Bradski
   * Stefano Fabri
   * Luis Ferraz
+  * Anguelos
 
 ### Schedule
 * Meets every two Thursdays at 3pm Central European Time (CET) via Hangouts.
