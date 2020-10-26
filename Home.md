@@ -43,6 +43,14 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [Consensus Clustering with Unsupervised Representation Learning](https://arxiv.org/abs/2010.01245)
 - [FC-DCNN: A densely connected neural network for stereo estimation](https://arxiv.org/abs/2010.06950)
 
+### Frameworks using Kornia:
+- [fastai](https://github.com/fastai)
+- [kaolin](https://github.com/NVIDIAGameWorks/kaolin) (adopted core functionalities)
+- [catalyst](https://github.com/catalyst-team/catalyst)
+- [tormentor](https://github.com/anguelos/tormentor)
+- [lucent](https://github.com/greentfrapp/lucent)
+- [dda](https://github.com/moskomule/dda)
+
 ### Kornia in education:
 - [Kornia Workshop](https://www.youtube.com/watch?v=kr1cR7P2AOY&t=3151s) - Robotics & AI Summer School 2020 (CSIC-IRI)
 - [Labs in computer vision course at Czech Technical University in Prague](https://cw.fel.cvut.cz/b192/courses/mpv/labs/1_intro/start)
