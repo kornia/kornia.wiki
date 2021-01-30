@@ -7,6 +7,7 @@
 
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code)
 - [Project Ideas List](#Project-Ideas-List)
+  - [Camera calibration module](#idea-camera-calibration-module)
 
 
 ## What is Google Summer of Code
