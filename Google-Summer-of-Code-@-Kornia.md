@@ -56,13 +56,13 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
     * ***Resources:***
       * [Camera resectioning ](https://en.wikipedia.org/wiki/Camera_resectioning) in Wikipedia.
         * Intrinsics:
-          * Opencv tutorial about camera calibration.
-          * Zhang’s camera calibration method is one of the most well known and accurate camera calibration methods.
+          * Opencv [tutorial](https://docs.opencv.org/master/dc/dbb/tutorial_py_calibration.html) about camera calibration.
+          * [Zhang's camera calibration](http://staff.fh-hagenberg.at/burger/publications/reports/2016Calibration/Burger-CameraCalibration-20160516.pdf) method is one of the most well known and accurate camera calibration methods.
         * Extrinsics:
-          * OpenCV tutorials (one, two) about pose estimation.
-          * PnP OpenCV function show some different methods that could be implemented. The most basic method iteratively estimates the camera/object pose using Levenberg-Marquardt optimization.
+          * OpenCV tutorials ([one](https://docs.opencv.org/master/d7/d53/tutorial_py_pose.html), [two](https://learnopencv.com/head-pose-estimation-using-opencv-and-dlib/)) about pose estimation.
+          * [PnP OpenCV function](https://docs.opencv.org/master/d9/d0c/group__calib3d.html#ga549c2075fac14829ff4a58bc931c033d) shows some different methods that could be implemented. The most basic method iteratively estimates the camera/object pose using Levenberg-Marquardt optimization.
     * ***Skills Required:*** Good geometry and linear algebra basis.
-    * ***Possible Mentors:*** Luis Ferraz (PhD, Kognia Sports), Francesc Moreno (PhD, IRI).
+    * ***Possible Mentors:*** [Luis Ferraz](https://www.linkedin.com/in/luis-f/) (PhD, Kognia Sports), [Francesc Moreno](https://www.iri.upc.edu/people/fmoreno/) (PhD, IRI).
     * ***Difficulty:*** Medium
 
 3. #### _IDEA:_ Better ecosystem with modern Local Features
