@@ -39,6 +39,28 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
     * ***Possible Mentors:*** Luis Ferraz (PhD, Kognia Sports), Francesc Moreno (PhD, IRI).
     * ***Difficulty:*** Medium
 
+2. #### _IDEA:_ Better ecosystem with modern Local Features
+   * ***Description:*** Add modern local features, e.g. R2D2, SuperPoint, DELF, D2Net, etc to the kornia.feature. Currently, there is no way practitioners could easily add learned local features to their code without cloning authors' implementation separately and spending time on code integration. Moreover, the official implementations of R2D2, SuperPoint have a restricted license, prohibiting its commercial usage. The student's goal is to adopt or re-implement the local feature and possibly re-train it from scratch following the description in the official paper.
+   * ***Expected Outcomes:*** 
+      * new modern local features with pre-trained weights are integrated into kornia.feature
+      * re-implementation is evaluated on standard benchmarks and has similar performance to the official implementation
+   * ***Resources:***
+      * [From handcrafted to deep local features: survey](https://arxiv.org/abs/1807.10254)
+      * [SuperPoint paper](https://arxiv.org/abs/1712.07629),
+      * [SuperGlue](https://arxiv.org/abs/1911.11763), 
+      * [R2D2](https://arxiv.org/abs/1906.06195)
+      * [KeyNet](https://arxiv.org/abs/1904.00889), 
+      * [KeyNet tensorflow implementation](https://github.com/axelBarroso/Key.Net)
+      * [D2Net pytorch implementation](https://github.com/mihaidusmanu/d2-net).
+      * [kornia.feature module documentation](https://kornia.readthedocs.io/en/latest/feature.html)
+           
+
+   * ***Skills Required:*** Experience with training deep neural networks in pytorch. Access to GPU (can be done with a Google Colab).
+   * ***Possible Mentors:*** [Dmytro Mishkin](https://twitter.com/ducha_aiki), CTU in Prague
+   * ***Difficulty:*** Medium/Hard.
+```
+***
+
 ***
 **Idea Template:**
 ```
