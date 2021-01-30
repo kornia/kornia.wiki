@@ -8,6 +8,7 @@
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist: 
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb: 
   - [Camera calibration module](#idea-camera-calibration-module)
+  - [Local features module](#)
 - [How to apply ?](#how-to-apply-) :student: 
 
 
