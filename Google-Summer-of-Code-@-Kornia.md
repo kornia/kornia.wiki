@@ -15,6 +15,8 @@
 
 ![Google Summer of Code](http://drive.google.com/uc?export=view&id=1yo95UpVhn1hGnw0vX1hKOgFaUFoDpx9X)
 
+_more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2021Presentation.pdf
+
 ## Project Ideas List
 
 1. #### _IDEA:_ Camera calibration module
