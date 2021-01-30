@@ -1,6 +1,6 @@
 # Welcome to the [Google Summer of Code](https://summerofcode.withgoogle.com) @ `Kornia`
 
-![Google Summer of Code](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-icon-192.png)
+![Google Summer of Code](http://drive.google.com/uc?export=view&id=1jVgPJ9qED-3syWATRJ04ZbPmpeN30-uf)
 
 
 # Table of Contents  
