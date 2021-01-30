@@ -5,17 +5,15 @@
 
 # Table of Contents  
 
-- [What is Google Summer of Code](#What-is-Google-Summer-of-Code)
-- [Project Ideas List](#Project-Ideas-List)
+- [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist: 
+- [Project Ideas List](#Project-Ideas-List) :bulb: :bulb: 
   - [Camera calibration module](#idea-camera-calibration-module)
+- [How to apply ?](#how-to-apply-) :student: 
 
 
 ## What is Google Summer of Code
 
 ![Google Summer of Code](http://drive.google.com/uc?export=view&id=1yo95UpVhn1hGnw0vX1hKOgFaUFoDpx9X)
-
-
-
 
 ## Project Ideas List
 
@@ -58,3 +56,5 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
    * ***Difficulty:*** <Easy, Medium, Hard> 
 ```
 ***
+
+## How to apply ?
