@@ -27,7 +27,7 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
       * Regarding the extrinsic calibration:
         * Integrate in Kornia one differentiable method to estimate the camera position wrt a given reference object in terms of rotation and translation.
     * ***Resources:***
-      *  in Wikip[Camera resectioning ](https://en.wikipedia.org/wiki/Camera_resectioning)edia.
+      * [Camera resectioning ](https://en.wikipedia.org/wiki/Camera_resectioning) in Wikipedia.
         * Intrinsics:
           * Opencv tutorial about camera calibration.
           * Zhang’s camera calibration method is one of the most well known and accurate camera calibration methods.
