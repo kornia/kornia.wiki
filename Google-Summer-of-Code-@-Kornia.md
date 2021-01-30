@@ -6,7 +6,8 @@
 # Table of Contents  
 
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist: 
-- [Project Ideas List](#Project-Ideas-List) :bulb: :bulb: 
+- [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
+  - [Improve documentation and tutorials website](#idea-improve-documentation-and-tutorials-website)
   - [Camera calibration module](#idea-camera-calibration-module)
   - [Local features module](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
@@ -21,7 +22,15 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## Project Ideas List
 
-1. #### _IDEA:_ Camera calibration module
+1. #### _IDEA:_ Improve documentation and tutorials website
+    * ***Description:***
+    * ***Expected Outcomes:*** 
+    * ***Resources:***
+    * ***Skills Required:*** Good geometry and linear algebra basis.
+    * ***Possible Mentors:*** Edgar Riba, GridAI || Victor Vaquero.
+    * ***Difficulty:*** Easy
+
+2. #### _IDEA:_ Camera calibration module
     * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration.  Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used. 
 This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have one of them in a differentiable fashion, running in GPU and simplify the process of developing new differentiable methods based on them.*
     * ***Expected Outcomes:*** 
@@ -41,7 +50,7 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
     * ***Possible Mentors:*** Luis Ferraz (PhD, Kognia Sports), Francesc Moreno (PhD, IRI).
     * ***Difficulty:*** Medium
 
-2. #### _IDEA:_ Better ecosystem with modern Local Features
+3. #### _IDEA:_ Better ecosystem with modern Local Features
    * ***Description:*** Add modern local features, e.g. R2D2, SuperPoint, DELF, D2Net, etc to the kornia.feature. Currently, there is no way practitioners could easily add learned local features to their code without cloning authors' implementation separately and spending time on code integration. Moreover, the official implementations of R2D2, SuperPoint have a restricted license, prohibiting its commercial usage. The student's goal is to adopt or re-implement the local feature and possibly re-train it from scratch following the description in the official paper.
    * ***Expected Outcomes:*** 
       * new modern local features with pre-trained weights are integrated into kornia.feature
@@ -59,7 +68,7 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
    * ***Possible Mentors:*** [Dmytro Mishkin](https://twitter.com/ducha_aiki), CTU in Prague
    * ***Difficulty:*** Medium/Hard.
 
-3. #### _IDEA:_ SfM module
+4. #### _IDEA:_ SfM module
    * ***Description:*** Implement differentiable structure-from-motion frontends (triangulation, camera resectioning) and backends (bundle adjustment, motion averaging).
    * ***Expected Outcomes:*** 
       * An `epipolar` submodule implementing two-view epipolar geometry functionality.
