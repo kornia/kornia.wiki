@@ -5,20 +5,35 @@
 
 # Table of Contents  
 
-- [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist: 
+- [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
+- [How to apply ?](#how-to-apply-) :student:
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
   - [Improve documentation and tutorials website](#idea-improve-documentation-and-tutorials-website)
   - [Camera calibration module](#idea-camera-calibration-module)
   - [Local features module](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
-- [How to apply ?](#how-to-apply-) :student: 
-
 
 ## What is Google Summer of Code
 
 ![Google Summer of Code](http://drive.google.com/uc?export=view&id=1yo95UpVhn1hGnw0vX1hKOgFaUFoDpx9X)
 
 _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2021Presentation.pdf
+
+## How to apply ?
+
+1. **Requirement: **Being a student at a university in an eligible country by GSoC.
+2. Read and learn the GSoC guidelines AND check the project ideas list below.
+4. Pre-Apply to this form and join Kornia's Slack to discuss with mentors about the project you are interested in applying.
+  - DISCLAIMER: We will check applicants resumes and valid Open Source contributions in GitHub.
+  - ADVICE: Do not open random pull requests with a single commit.
+5. IF there's a good match with any potential student/mentor THEN the mentors will contact the student to iterate the project proposal.
+  - DISCLAMER: this is a full-time intership; do not expect being contacted if you are already working or you cannot spend time on the project.
+6. The student has to officially apply through GSoC website !! (VERY IMPORTANT)
+7. The project admins will balance the applications 
+  - DISCLAIMER: we won't consider any application without a previous contact with the student.
+  - The pre-selected student might expect an interview from the mentor.
+8. IF you passed this process THEN Congratulation!! Google will notify you about being accepted in the GSoC.
+9. GO TO How do I pass the GSoC evaluations ?
 
 ## Project Ideas List
 
@@ -77,24 +92,6 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
    * ***Possible Mentors:*** [Krishna Murthy](https://krrish94.github.io/), [Mila](https://mila.quebec/en/) || [Edgar Riba](https://github.com/edgarriba), GridAI.
    * ***Difficulty:*** Hard.
 
-***
-**Idea Template:**
-```
-1. #### _IDEA:_ <Descriptive Title>
-   * ***Description:*** 3-7 sentences describing the task
-   * ***Expected Outcomes:*** 
-      * < Short bullet list describing what is to be accomplished >
-      * <i.e. create a new module called "bla bla">
-      * < Has method to accomplish X >
-      * <...>
-  * ***Resources:***
-         * [For example a paper citation](https://arxiv.org/pdf/1802.08091.pdf)
-         * [For example an existing feature request](https://github.com/opencv/opencv/issues/11013)
-         * [Possibly an existing related module](https://github.com/opencv/opencv_contrib/tree/master/modules/optflow) that includes some new optical flow algorithms.
-   * ***Skills Required:*** < for example: mastery plus experience coding in C++, college course work in vision that covers optical flow, python. Best if you have also worked with deep neural networks. >
-   * ***Possible Mentors:*** < your name goes here >
-   * ***Difficulty:*** <Easy, Medium, Hard> 
-```
-***
+## How do I pass the GSoC evaltuations ?
 
-## How to apply ?
+Once, you accept ...
