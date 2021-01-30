@@ -46,14 +46,14 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
     * ***Difficulty:*** Easy
 
 2. #### _IDEA:_ Camera calibration module
-    * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration.  Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used. 
+    * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration. Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used.
 
-This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have one of them in a differentiable fashion, running in GPU and simplify the process of developing new differentiable methods based on them.*
+        This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have at least one of those algorithms implemented in a differentiable fashion, running in GPU and providing an easy way to develop new differentiable methods based on them.
     * ***Expected Outcomes:*** 
       * Regarding the intrinsic calibration:
-        * Integrate in Kornia one differentiable method to estimate the intrinsic and undistortion parameters.
+        * Merge in Kornia one differentiable method to estimate the intrinsic and undistortion parameters.
       * Regarding the extrinsic calibration:
-        * Integrate in Kornia one differentiable method to estimate the camera position wrt a given reference object in terms of rotation and translation.
+        * Merge in Kornia one differentiable method to estimate the camera position wrt a given reference object in terms of rotation and translation.
     * ***Resources:***
       * [Camera resectioning ](https://en.wikipedia.org/wiki/Camera_resectioning) in Wikipedia.
         * Intrinsics:
@@ -64,7 +64,7 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
           * [PnP OpenCV function](https://docs.opencv.org/master/d9/d0c/group__calib3d.html#ga549c2075fac14829ff4a58bc931c033d) shows some different methods that could be implemented. The most basic method iteratively estimates the camera/object pose using Levenberg-Marquardt optimization.
     * ***Skills Required:*** Good geometry and linear algebra basis. Experience using PyTorch.
     * ***Possible Mentors:*** [Luis Ferraz](https://www.linkedin.com/in/luis-f/) (PhD, Kognia Sports), [Francesc Moreno](https://www.iri.upc.edu/people/fmoreno/) (PhD, IRI).
-    * ***Difficulty:*** Medium
+    * ***Difficulty:*** Medium/Hard
 
 3. #### _IDEA:_ Better ecosystem with modern Local Features
    * ***Description:*** Add modern local features, e.g. R2D2, SuperPoint, DELF, D2Net, etc to the kornia.feature. Currently, there is no way practitioners could easily add learned local features to their code without cloning authors' implementation separately and spending time on code integration. Moreover, the official implementations of R2D2, SuperPoint have a restricted license, prohibiting its commercial usage. The student's goal is to adopt or re-implement the local feature and possibly re-train it from scratch following the description in the official paper.
