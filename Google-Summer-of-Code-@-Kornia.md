@@ -32,7 +32,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 7. The project admins will balance the applications 
   - DISCLAIMER: we won't consider any application without a previous contact with the student.
   - The pre-selected student might expect an interview from the mentor.
-8. IF you passed this process THEN Congratulation!! Google will notify you about being accepted in the GSoC.
+8. IF you passed this process THEN Congratulations!! Google will notify you about being accepted in the GSoC.
 9. GO TO How do I pass the GSoC evaluations ?
 
 ## Project Ideas List
