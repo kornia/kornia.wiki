@@ -8,7 +8,7 @@
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
 - [How to apply ?](#how-to-apply-) :student:
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
-  - [Improve documentation and tutorials website](#idea-improve-documentation-and-tutorials-website)
+  - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
   - [Camera calibration module](#idea-camera-calibration-module)
   - [Local features module](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
@@ -37,11 +37,11 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## Project Ideas List
 
-1. #### _IDEA:_ Improve documentation, tutorials website, benchmarks
-    * ***Description:*** Review the documentation and the tutorials website. Create re-organise existing tutorials, create new examples, improve testing on the tutorials, better link between functions and examples, etc.
+1. #### _IDEA:_ Improve documentation, tutorials website
+    * ***Description:*** Review the documentation and the tutorials website. Re-organise existing tutorials, create new examples, improve testing on the tutorials, better link between functions and examples, benchmarks, etc.
     * ***Expected Outcomes:***
       * A new reformatted website for tutorials and examples.
-      * Proper benchmarking suite.
+      * Proper benchmarkin suite.
     * ***Resources:***
       * https://github.com/kornia/kornia-examples
       * https://github.com/kornia/tutorials
