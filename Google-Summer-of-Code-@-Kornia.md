@@ -47,6 +47,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 2. #### _IDEA:_ Camera calibration module
     * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration.  Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used. 
+
 This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have one of them in a differentiable fashion, running in GPU and simplify the process of developing new differentiable methods based on them.*
     * ***Expected Outcomes:*** 
       * Regarding the intrinsic calibration:
@@ -61,7 +62,7 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
         * Extrinsics:
           * OpenCV tutorials ([one](https://docs.opencv.org/master/d7/d53/tutorial_py_pose.html), [two](https://learnopencv.com/head-pose-estimation-using-opencv-and-dlib/)) about pose estimation.
           * [PnP OpenCV function](https://docs.opencv.org/master/d9/d0c/group__calib3d.html#ga549c2075fac14829ff4a58bc931c033d) shows some different methods that could be implemented. The most basic method iteratively estimates the camera/object pose using Levenberg-Marquardt optimization.
-    * ***Skills Required:*** Good geometry and linear algebra basis.
+    * ***Skills Required:*** Good geometry and linear algebra basis. Experience using PyTorch.
     * ***Possible Mentors:*** [Luis Ferraz](https://www.linkedin.com/in/luis-f/) (PhD, Kognia Sports), [Francesc Moreno](https://www.iri.upc.edu/people/fmoreno/) (PhD, IRI).
     * ***Difficulty:*** Medium
 
