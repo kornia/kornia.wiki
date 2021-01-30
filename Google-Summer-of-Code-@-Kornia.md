@@ -37,11 +37,16 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## Project Ideas List
 
-1. #### _IDEA:_ Improve documentation and tutorials website
-    * ***Description:***
-    * ***Expected Outcomes:*** 
+1. #### _IDEA:_ Improve documentation, tutorials website, benchmarks
+    * ***Description:*** Review the documentation and the tutorials website. Create re-organise existing tutorials, create new examples, improve testing on the tutorials, better link between functions and examples, etc.
+    * ***Expected Outcomes:***
+      * A new reformatted website for tutorials and examples.
+      * Proper benchmarking suite.
     * ***Resources:***
-    * ***Skills Required:*** Good geometry and linear algebra basis.
+      * https://github.com/kornia/kornia-examples
+      * https://github.com/kornia/tutorials
+      * https://github.com/kornia/kornia-benchmark
+    * ***Skills Required:*** PyTorch and basic knowledge about computer vision and Kornia
     * ***Possible Mentors:*** Edgar Riba, GridAI || Victor Vaquero.
     * ***Difficulty:*** Easy
 
