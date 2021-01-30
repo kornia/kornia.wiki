@@ -8,7 +8,8 @@
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist: 
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb: 
   - [Camera calibration module](#idea-camera-calibration-module)
-  - [Local features module](#)
+  - [Local features module](#idea-better-ecosystem-with-modern-local-features)
+  - [SfM Module](#sfm-module)
 - [How to apply ?](#how-to-apply-) :student: 
 
 
@@ -54,13 +55,18 @@ This module can be oriented in two directions: intrinsic or extrinsic calibratio
       * [KeyNet tensorflow implementation](https://github.com/axelBarroso/Key.Net)
       * [D2Net pytorch implementation](https://github.com/mihaidusmanu/d2-net).
       * [kornia.feature module documentation](https://kornia.readthedocs.io/en/latest/feature.html)
-           
-
    * ***Skills Required:*** Experience with training deep neural networks in pytorch. Access to GPU (can be done with a Google Colab).
    * ***Possible Mentors:*** [Dmytro Mishkin](https://twitter.com/ducha_aiki), CTU in Prague
    * ***Difficulty:*** Medium/Hard.
-```
-***
+
+3. #### _IDEA:_ SfM module
+   * ***Description:*** Implement differentiable structure-from-motion frontends (triangulation, camera resectioning) and backends (bundle adjustment, motion averaging).
+   * ***Expected Outcomes:*** 
+      * An `epipolar` submodule implementing two-view epipolar geometry functionality.
+      * A `frontend` submodule that scales existing feature matching routines to large image collections.
+      * A `backend` submodule implementing routines for nonlinear least squares optimization (bundle adjustment).
+   * ***Possible Mentors:*** [Krishna Murthy](https://krrish94.github.io/), [Mila](https://mila.quebec/en/) || [Edgar Riba](https://github.com/edgarriba), GridAI.
+   * ***Difficulty:*** Hard.
 
 ***
 **Idea Template:**
