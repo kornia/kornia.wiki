@@ -51,9 +51,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
     * ***Difficulty:*** Easy
 
 2. #### _IDEA:_ Camera calibration module
-    * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration. Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used.
-
-        This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have at least one of those algorithms implemented in a differentiable fashion, running in GPU and providing an easy way to develop new differentiable methods based on them.
+    * ***Description:*** Create an API with low level and possibly high level routines to perform camera calibration. Currently, OpenCV is one of the few libraries where this kind of algorithms can be found and easily used. This module can be oriented in two directions: intrinsic or extrinsic calibration. The goal is to have at least one of those algorithms implemented in a differentiable fashion, running in GPU and providing an easy way to develop new differentiable methods based on them.
     * ***Expected Outcomes:*** 
       * Regarding the intrinsic calibration:
         * Merge in Kornia one differentiable method to estimate the intrinsic and undistortion parameters.
