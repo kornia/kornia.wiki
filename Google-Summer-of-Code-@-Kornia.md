@@ -21,8 +21,8 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## How to apply ?
 
-1. **Requirement: **Being a student at a university in an eligible country by GSoC.
-2. Read and learn the GSoC guidelines AND check the project ideas list below.
+1. **Are you a student at a university in an eligible country by GSoC ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]**
+2. Go through the [Project Ideas List](#Project-Ideas-List) list below.
 4. Pre-Apply to this form and join Kornia's Slack to discuss with mentors about the project you are interested in applying.
   - DISCLAIMER: We will check applicants resumes and valid Open Source contributions in GitHub.
   - ADVICE: Do not open random pull requests with a single commit.
