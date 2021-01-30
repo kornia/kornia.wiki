@@ -9,7 +9,7 @@
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb: 
   - [Camera calibration module](#idea-camera-calibration-module)
   - [Local features module](#idea-better-ecosystem-with-modern-local-features)
-  - [SfM Module](#sfm-module)
+  - [SfM module](#idea-sfm-module)
 - [How to apply ?](#how-to-apply-) :student: 
 
 
