@@ -106,7 +106,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
    * ***Possible Mentors:*** [Krishna Murthy](https://krrish94.github.io/), [Mila](https://mila.quebec/en/) || [Edgar Riba](https://github.com/edgarriba), GridAI.
    * ***Difficulty:*** Hard.
 
-4. #### _IDEA:_ Probabilistic testing framework
+5. #### _IDEA:_ Probabilistic testing framework
    * ***Description:*** Write probabilistic testing for non-deterministic augmentations. Monte Carlo based testing of functions allows for testing.
    * ***Expected Outcomes:*** 
       * Testable Reproducibility of random methods.
@@ -116,7 +116,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## How do I pass the GSoC evaluations ?
 
-The program duration ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
+The program duration is ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
 
 :bangbang: To **PASS** the mid-term and final evaluations you **MUST** have a **MERGED** pull-request :arrow_right: you'll get your cut :sunglasses: 
 
