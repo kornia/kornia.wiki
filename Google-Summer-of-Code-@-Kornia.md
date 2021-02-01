@@ -13,7 +13,7 @@
   - [SfM module](#idea-sfm-module)
   - [Probabilistic testing framework](#idea-probabilistic-testing-framework)
 - [Timeline](#timeline) :calendar: 
-- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-?) :bar_chart:
+- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-?) :confetti_ball:
 
 ## What is Google Summer of Code
 
@@ -25,7 +25,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 1. **Are you a student at a university in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
 2. **GO** through the [Project Ideas List](#Project-Ideas-List) list below :page_facing_up: 
-4. Pre-Apply to this [ [**FORM**] ](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
+4. Pre-Apply to this [[ **FORM** ]](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
 5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 6. **ELSE** improve your skills and try next year :repeat:
 7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/) !! **(VERY IMPORTANT)** :warning: :warning:
@@ -116,7 +116,12 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## How do I pass the GSoC evaluations ?
 
-Once, you accept .
+The program duration ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
+
+To **PASS** the mid-term and final evaluations you **MUST** have a **MERGED** pull-request :arrow_right: you'll get your cut :sunglasses: 
+
+- Google pays you **IF ONLY IF** you pass the evaluations :godmode:
+- The mentors will evaluate you based on the performance during the project.                                                                                                           
 
 ## Timeline
 
