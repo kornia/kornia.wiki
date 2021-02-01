@@ -28,7 +28,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 4. Pre-Apply to this [[ **FORM** ]](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
 5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 6. **ELSE** improve your skills and try next year :repeat:
-7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/) !! **(VERY IMPORTANT)** :warning: :warning:
+7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** :warning: :warning:
 8. The project admins will balance the applications :shipit: :balance_scale:
 9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
 10. **GO TO** [How do I pass the GSoC evaluations ?](how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
