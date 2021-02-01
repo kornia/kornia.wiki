@@ -31,7 +31,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** :warning: :warning:
 8. The project admins will balance the applications :shipit: :balance_scale:
 9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
-10. **GO TO** [How do I pass the GSoC evaluations ?](how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
+10. **GO TO** [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
 
 **DISCLAIMERS:**
  - We won't consider any application from a student that hasn't been contacted by a mentor.
