@@ -10,8 +10,9 @@
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
   - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
   - [Camera calibration module](#idea-camera-calibration-module)
-  - [Local features module](#idea-better-ecosystem-with-modern-local-features)
+  - [Better ecosystem with modern Local Features](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
+  - [Probabilistic testing framework](#idea-probabilistic-testing-framework)
 
 ## What is Google Summer of Code
 
@@ -95,6 +96,14 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
       * A `backend` submodule implementing routines for nonlinear least squares optimization (bundle adjustment).
    * ***Possible Mentors:*** [Krishna Murthy](https://krrish94.github.io/), [Mila](https://mila.quebec/en/) || [Edgar Riba](https://github.com/edgarriba), GridAI.
    * ***Difficulty:*** Hard.
+
+4. #### _IDEA:_ Probabilistic testing framework
+   * ***Description:*** Write probabilistic testing for non-deterministic augmentations. Monte Carlo based testing of functions allows for testing.
+   * ***Expected Outcomes:*** 
+      * Testable Reproducibility of random methods.
+      * Testing Reproducibility across devices.
+   * ***Possible Mentors:*** Anguelos, Jian.
+   * ***Difficulty:*** Medium.
 
 ## How do I pass the GSoC evaltuations ?
 
