@@ -2,7 +2,6 @@
 
 ![Google Summer of Code](http://drive.google.com/uc?export=view&id=1jVgPJ9qED-3syWATRJ04ZbPmpeN30-uf)
 
-
 # Table of Contents  
 
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
@@ -22,19 +21,26 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## How to apply ?
 
-1. **Are you a student at a university in an eligible country by GSoC ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]**
-2. Go through the [Project Ideas List](#Project-Ideas-List) list below.
-4. Pre-Apply to this form and join Kornia's Slack to discuss with mentors about the project you are interested in applying.
-  - DISCLAIMER: We will check applicants resumes and valid Open Source contributions in GitHub.
-  - ADVICE: Do not open random pull requests with a single commit.
-5. IF there's a good match with any potential student/mentor THEN the mentors will contact the student to iterate the project proposal.
-  - DISCLAMER: this is a full-time intership; do not expect being contacted if you are already working or you cannot spend time on the project.
-6. The student has to officially apply through GSoC website !! (VERY IMPORTANT)
-7. The project admins will balance the applications 
-  - DISCLAIMER: we won't consider any application without a previous contact with the student.
-  - The pre-selected student might expect an interview from the mentor.
-8. IF you passed this process THEN Congratulations!! Google will notify you about being accepted in the GSoC.
-9. GO TO How do I pass the GSoC evaluations ?
+1. **Are you a student at a university in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
+2. **GO** through the [Project Ideas List](#Project-Ideas-List) list below. :page_facing_up: 
+4. Pre-Apply to this [ [**FORM**] ](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join _Kornia_ Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
+5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand: **OTHERWISE** improve your skills and try next year. :repeat:
+6. **SUBMIT** your project proposal through GSoC website !! **(VERY IMPORTANT)** :warning: :warning:
+7. The project admins will balance the applications :shipit: :balance_scale:
+8. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
+9. **GO TO** How do I pass the GSoC evaluations ? [NEXT](how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
+
+**DISCLAIMERS:**
+ - We won't consider any application from a student that hasn't been contacted by a mentor.
+ - Projects without a detailed schedule won't be considered. :calendar: 
+ - The GSoC is a full-time internship; do not expect being contacted or if you are already working.
+ - A Project failure is not an option; we won't take that risk.
+ - The final application is on the GSoC site; otherwise your are out.
+ - Do not open useless pull requests to increase your git history; we'll know how to detect fake profiles.
+ - Pre-selected students might expect a screen interview.
+ - Google pays to the student; not kornia.org.
+ - If you are not notified by Google; you are not in.
+ - Read the GSoC student [**GUIDELINES**](https://google.github.io/gsocguides/student/) & [**FAQ**](https://developers.google.com/open-source/gsoc/faq)
 
 ## Project Ideas List
 
@@ -105,6 +111,6 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
    * ***Possible Mentors:*** Anguelos, Jian.
    * ***Difficulty:*** Medium.
 
-## How do I pass the GSoC evaltuations ?
+## How do I pass the GSoC evaluations ?
 
 Once, you accept ...
