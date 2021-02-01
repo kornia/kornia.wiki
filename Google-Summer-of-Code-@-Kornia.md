@@ -118,7 +118,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 The program duration ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
 
-To **PASS** the mid-term and final evaluations you **MUST** have a **MERGED** pull-request :arrow_right: you'll get your cut :sunglasses: 
+:bangbang: To **PASS** the mid-term and final evaluations you **MUST** have a **MERGED** pull-request :arrow_right: you'll get your cut :sunglasses: 
 
 - Google pays you **IF ONLY IF** you pass the evaluations :godmode:
 - The mentors will evaluate you based on the performance during the project.                                                                                                           
