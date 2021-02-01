@@ -24,11 +24,12 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 1. **Are you a student at a university in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
 2. **GO** through the [Project Ideas List](#Project-Ideas-List) list below. :page_facing_up: 
 4. Pre-Apply to this [ [**FORM**] ](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join _Kornia_ Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
-5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand: **OTHERWISE** improve your skills and try next year. :repeat:
-6. **SUBMIT** your project proposal through GSoC website !! **(VERY IMPORTANT)** :warning: :warning:
-7. The project admins will balance the applications :shipit: :balance_scale:
-8. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
-9. **GO TO** How do I pass the GSoC evaluations ? [NEXT](how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
+5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
+6 **ELSE** improve your skills and try next year. :repeat:
+7. **SUBMIT** your project proposal through GSoC website !! **(VERY IMPORTANT)** :warning: :warning:
+8. The project admins will balance the applications :shipit: :balance_scale:
+9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
+10. **GO TO** How do I pass the GSoC evaluations ? [NEXT](how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
 
 **DISCLAIMERS:**
  - We won't consider any application from a student that hasn't been contacted by a mentor.
