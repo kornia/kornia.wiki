@@ -12,7 +12,8 @@
   - [Better ecosystem with modern Local Features](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
   - [Probabilistic testing framework](#idea-probabilistic-testing-framework)
-- [Timeline](#timeline)
+- [Timeline](#timeline) :calendar: 
+- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-?) :bar_chart:
 
 ## What is Google Summer of Code
 
