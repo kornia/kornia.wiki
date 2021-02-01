@@ -12,6 +12,7 @@
   - [Better ecosystem with modern Local Features](#idea-better-ecosystem-with-modern-local-features)
   - [SfM module](#idea-sfm-module)
   - [Probabilistic testing framework](#idea-probabilistic-testing-framework)
+- [Timeline](#timeline)
 
 ## What is Google Summer of Code
 
@@ -23,7 +24,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 1. **Are you a student at a university in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
 2. **GO** through the [Project Ideas List](#Project-Ideas-List) list below :page_facing_up: 
-4. Pre-Apply to this [ [**FORM**] ](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join _Kornia_ Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
+4. Pre-Apply to this [ [**FORM**] ](https://forms.gle/zqzuDuZywQJ3sH3L7) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-CnydWe5fmvkcktIeRFGCEQ)]
 5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 6. **ELSE** improve your skills and try next year :repeat:
 7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/) !! **(VERY IMPORTANT)** :warning: :warning:
@@ -114,4 +115,21 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
 
 ## How do I pass the GSoC evaluations ?
 
-Once, you accept ...
+Once, you accept .
+
+## Timeline
+
+The Full Program Timeline: https://summerofcode.withgoogle.com/how-it-works/#timeline
+
+- **Organization Applications Open** - [ January 29, 2021 ] :clapper:
+- Organization Application Deadline - [ February 19, 2021 ] :date: 
+- **Organizations Announced** - [ March 9, 2021 ] :pray:
+- Student Application Period - [ March 29, 2021 - April 13, 2021 ] :student: 
+- **Application Review Period** - [ April 13, 2021 - May 17, 2021 ] :date: 
+- Student Projects Announced - [ May 17, 2021 ] :loudspeaker: 
+- **Community Bonding** - [ May 17, 2021 - June 7, 2021 ] :busts_in_silhouette:
+- Coding - [ June 7, 2021 - August 16, 2021 ] :woman_technologist: 
+- **Evaluations** - [ July 12 - 16, 2021 ]
+- Students Submit Code and Final Evaluations [ August 16 - 23, 2021 ] :octocat:
+- **Mentors Submit Final Evaluations** [ August 23 - 30, 2021 ]
+- **Results Announced** [ August 31, 2021 ] :bar_chart:
