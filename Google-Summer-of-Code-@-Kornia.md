@@ -13,7 +13,7 @@
   - [SfM module](#idea-sfm-module)
   - [Probabilistic testing framework](#idea-probabilistic-testing-framework)
 - [Timeline](#timeline) :calendar: 
-- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-?) :confetti_ball:
+- [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations-) :confetti_ball:
 
 ## What is Google Summer of Code
 
