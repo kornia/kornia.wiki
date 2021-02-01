@@ -57,7 +57,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
       * https://github.com/kornia/tutorials
       * https://github.com/kornia/kornia-benchmark
     * ***Skills Required:*** PyTorch and basic knowledge about computer vision and Kornia
-    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), GridAI || Victor Vaquero.
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), GridAI || [Victor Vaquero](https://www.victorvaquero.me), IVEX.ai.
     * ***Difficulty:*** Easy
 
 2. #### _IDEA:_ Camera calibration module
