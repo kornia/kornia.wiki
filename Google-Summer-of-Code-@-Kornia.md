@@ -127,15 +127,15 @@ The program duration is ~2months; we will be flexible but there are some major [
 
 The Full Program Timeline: https://summerofcode.withgoogle.com/how-it-works/#timeline
 
-- **Organization Applications Open** - [ January 29, 2021 ] :clapper:
-- **Organization Application Deadline** - [ February 19, 2021 ] :date: 
-- **Organizations Announced** - [ March 9, 2021 ] :pray:
-- **Student Application Period** - [ March 29, 2021 - April 13, 2021 ] :student: 
-- **Application Review Period** - [ April 13, 2021 - May 17, 2021 ] :date: 
-- **Student Projects Announced** - [ May 17, 2021 ] :loudspeaker: 
-- **Community Bonding** - [ May 17, 2021 - June 7, 2021 ] :busts_in_silhouette:
-- **Coding** - [ June 7, 2021 - August 16, 2021 ] :woman_technologist: 
-- **Evaluations** - [ July 12 - 16, 2021 ]
-- **Students Submit Code and Final Evaluations** [ August 16 - 23, 2021 ] :octocat:
-- **Mentors Submit Final Evaluations** [ August 23 - 30, 2021 ]
-- **Results Announced** [ August 31, 2021 ] :bar_chart:
+- [ ] **Organization Applications Open** - [ January 29, 2021 ] :clapper:
+- [ ] **Organization Application Deadline** - [ February 19, 2021 ] :date: 
+- [ ] **Organizations Announced** - [ March 9, 2021 ] :pray:
+- [ ] **Student Application Period** - [ March 29, 2021 - April 13, 2021 ] :student: 
+- [ ] **Application Review Period** - [ April 13, 2021 - May 17, 2021 ] :date: 
+- [ ] **Student Projects Announced** - [ May 17, 2021 ] :loudspeaker: 
+- [ ] **Community Bonding** - [ May 17, 2021 - June 7, 2021 ] :busts_in_silhouette:
+- [ ] **Coding** - [ June 7, 2021 - August 16, 2021 ] :woman_technologist: 
+- [ ] **Evaluations** - [ July 12 - 16, 2021 ]
+- [ ] **Students Submit Code and Final Evaluations** [ August 16 - 23, 2021 ] :octocat:
+- [ ] **Mentors Submit Final Evaluations** [ August 23 - 30, 2021 ]
+- [ ] **Results Announced** [ August 31, 2021 ] :bar_chart:
