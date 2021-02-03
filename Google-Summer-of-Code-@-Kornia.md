@@ -39,7 +39,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
  - The GSoC is a full-time internship; do not expect being contacted or if you are already working.
  - A Project failure is not an option; we won't take that risk.
  - The final application is on the GSoC site; otherwise your are out.
- - Do not open useless pull requests to increase your git history; we'll know how to detect fake profiles.
+ - Do not open useless pull requests to increase your git history; we know how to detect fake profiles.
  - Pre-selected students might expect a screen interview.
  - Google pays to the student; not kornia.org.
  - If you are not notified by Google; you are not in.
