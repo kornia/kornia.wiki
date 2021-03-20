@@ -1,6 +1,7 @@
 * [Home](https://github.com/arraiyopensource/kornia/wiki)
   * [Kornia Planet](https://github.com/arraiyopensource/kornia/wiki/kornia-planet)
   * [Meeting Notes](https://github.com/arraiyopensource/kornia/wiki/Meeting-Notes)
+    * [2021](https://github.com/arraiyopensource/kornia/wiki/2021)
     * [2020](https://github.com/arraiyopensource/kornia/wiki/2020)
     * [2019](https://github.com/arraiyopensource/kornia/wiki/2019)
   * [Google Summer of Code 2021](https://github.com/kornia/kornia/wiki/Google-Summer-of-Code-@-Kornia)
