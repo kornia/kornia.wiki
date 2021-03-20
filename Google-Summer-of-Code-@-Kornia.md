@@ -128,8 +128,8 @@ The program duration is ~2months; we will be flexible but there are some major [
 The Full Program Timeline: https://summerofcode.withgoogle.com/how-it-works/#timeline
 
 - [x] **Organization Applications Open** - [ January 29, 2021 ] :clapper: :heavy_check_mark:
-- [ ] **Organization Application Deadline** - [ February 19, 2021 ] :date: 
-- [ ] **Organizations Announced** - [ March 9, 2021 ] :pray:
+- [x] **Organization Application Deadline** - [ February 19, 2021 ] :date: 
+- [ ] **Organizations Announced** - [ March 9, 2021 ] :pray: -> **WE ARE OUT** :(
 - [ ] **Student Application Period** - [ March 29, 2021 - April 13, 2021 ] :student: 
 - [ ] **Application Review Period** - [ April 13, 2021 - May 17, 2021 ] :date: 
 - [ ] **Student Projects Announced** - [ May 17, 2021 ] :loudspeaker: 
