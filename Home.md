@@ -44,12 +44,17 @@ Please checkout the meeting notes [here](https://github.com/kornia/kornia/wiki/M
 - [FC-DCNN: A densely connected neural network for stereo estimation](https://arxiv.org/abs/2010.06950)
 
 ### Frameworks using Kornia:
+- [lightning-flash](https://github.com/PyTorchLightning/lightning-flash)
 - [fastai](https://github.com/fastai)
-- [kaolin](https://github.com/NVIDIAGameWorks/kaolin) (adopted core functionalities)
 - [catalyst](https://github.com/catalyst-team/catalyst)
 - [tormentor](https://github.com/anguelos/tormentor)
 - [lucent](https://github.com/greentfrapp/lucent)
 - [dda](https://github.com/moskomule/dda)
+- [gradslam](https://github.com/gradslam/gradslam)
+- [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox)
+- [Simple StyleGan2 for Pytorch](https://github.com/lucidrains/stylegan2-pytorch)
+- [Machine Learning Workspace](https://github.com/ml-tooling/ml-workspace)
+- [Kaggle](https://github.com/Kaggle)
 
 ### Kornia in education:
 - [Kornia Workshop](https://www.youtube.com/watch?v=kr1cR7P2AOY&t=3151s) - Robotics & AI Summer School 2020 (CSIC-IRI)
