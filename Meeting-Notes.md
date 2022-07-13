@@ -3,6 +3,7 @@
 * Dmytro Mishkin
 * Jian Shi
 * Luis Ferraz
+* Long
 
 Sometimes:
   * Gary Bradski
