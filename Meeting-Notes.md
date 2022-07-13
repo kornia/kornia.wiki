@@ -8,6 +8,7 @@
 Sometimes:
   * Gary Bradski
   * Stefano Fabri
+  * Ethan
   * Anguelos
 
 ### Schedule
