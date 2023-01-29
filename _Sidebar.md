@@ -6,3 +6,4 @@
     * [2020](https://github.com/arraiyopensource/kornia/wiki/2020)
     * [2019](https://github.com/arraiyopensource/kornia/wiki/2019)
   * [Google Summer of Code 2021](https://github.com/kornia/kornia/wiki/Google-Summer-of-Code-@-Kornia)
+  * [Google Summer of Code 2021](https://github.com/kornia/kornia/wiki/Kornia-@-Google-Summer-of-Code-2023)
