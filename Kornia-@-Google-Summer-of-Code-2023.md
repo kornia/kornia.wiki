@@ -10,7 +10,7 @@
   - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
   - TODO: add more ideas
 - [Timeline](#timeline) :calendar: 
-- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-?) :rocket:
+- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-) :rocket:
 
 ## What is Google Summer of Code
 
@@ -72,5 +72,5 @@ The program duration is ~2months; we will be flexible but there are some major [
 The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2023
 
 - [x] **Org Applications Open** - [ January 23, 2023 ] :clapper: :heavy_check_mark:
-- [x] **Org Application Deadline** - [ February 07 2023 ] :date: 
+- [ ] **Org Application Deadline** - [ February 07 2023 ] :date: 
 - [ ] **Org Notification Date** - [ February 21, 2023 ] :pray:
