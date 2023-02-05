@@ -58,6 +58,20 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
     * ***Difficulty:*** Easy
     * ***Duration:*** 175 hours
 
+2. #### _IDEA:_ Add distributed execution to Limbus
+    * ***Description:*** Limbus is a new open source framework to create Machine Learning pipelines within the context of Deep Learning and writen in terms of differentiable tensors message passing on top of Kornia and PyTorch. Currently Limbus take advantage of asyncio to asyncronously execute the different components of the pipeline, in this project we want to be able to execute those components or maybe sets of components in different machines in a transparent way.
+    * ***Expected Outcomes:***
+      * A new API allowing distributed execution.
+    * ***Resources:***
+      * https://github.com/kornia/limbus
+      * https://github.com/kornia/limbus-components
+      * https://grpc.io/
+    * ***Skills Required:*** Python and basic knowledge of grpc or similar libraries.
+    * ***Possible Mentors:*** [Luis Ferraz](https://github.com/lferraz)
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
+
 ## How do I pass the GSoC evaluations ?
 
 The program duration is ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
