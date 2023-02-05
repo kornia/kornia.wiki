@@ -8,7 +8,7 @@
 - [How to apply ?](#how-to-apply-) :student:
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
   - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
-  - [Automatic Augmentations API](##idea-automatic-augmentations-api)
+  - [Automatic Augmentations API](#idea-automatic-augmentations-api)
   - [Add distributed execution to Limbus](#idea-add-distributed-execution-to-limbus)
   - [Make kornia fully-runnable on Apple Silicon chips](#idea-make-kornia-fully-runnable-on-apple-silicon-chips)
   - [Object Detection API](#idea-object-detection-api)
