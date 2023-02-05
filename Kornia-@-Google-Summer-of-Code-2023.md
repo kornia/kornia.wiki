@@ -8,7 +8,12 @@
 - [How to apply ?](#how-to-apply-) :student:
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
   - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
-  - TODO: add more ideas
+  - [Automatic Augmentations API](##idea-automatic-augmentations-api)
+  - [Add distributed execution to Limbus](#idea-add-distributed-execution-to-limbus)
+  - [Make kornia fully-runnable on Apple Silicon chips](#idea-make-kornia-fully-runnable-on-apple-silicon-chips)
+  - [Object Detection API](#idea-object-detection-api)
+  - [Support to torchdynamo and Triton](#idea-support-to-torchdynamo-and-triton)
+  - [Expand kornia io with Image, Video, Cameras api](#idea-expand-kornia-io-with-image-video-cameras-api)
 - [Timeline](#timeline) :calendar: 
 - [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-) :rocket:
 
