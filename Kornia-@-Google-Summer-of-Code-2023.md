@@ -87,6 +87,20 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
+4. #### _IDEA:_ Make kornia fully-runnable on Apple Silicon chips
+    * ***Description:*** Apple Silicon devices become more and more used in by computer vision developers. However, there Pytorch does not fully support them https://github.com/pytorch/pytorch/issues?q=is%3Aopen+is%3Aissue+label%3A%22module%3A+mps%22 
+For the most operations, though, it is possible to write a custom implementation of the kornia functions, which would work together with current PyTorch version
+    * ***Expected Outcomes:***
+      * All kornia tests would be passing on M1 device
+    * ***Resources:***
+      * https://github.com/kornia/kornia/issues/1717
+    * ***Skills Required:***
+      * Basic PyTorch and Python programming skill
+      * Access to Apple Silicon device (MacBook M1/M2)
+    * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki)
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
 
 ## How do I pass the GSoC evaluations ?
 
