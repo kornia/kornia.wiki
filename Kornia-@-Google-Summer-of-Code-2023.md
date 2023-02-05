@@ -101,6 +101,22 @@ For the most operations, though, it is possible to write a custom implementation
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
+5. #### _IDEA:_ Object Detection API
+    * ***Description:***  Choose and implement from scratch an Object Detection API taking as reference a reference state of the art method suitable for production environments. Run some evaluations and provide training code with robust api, tests, and docs.
+    * ***Expected Outcomes:***
+      * A high level api to perform object detection using the kornia ecosystem packages e.g augmentations, losses or metrics.
+      * Tutorials and documentation about how to use the api for inference and training.
+      * Improve other needed components of the library like losses or metrics.
+    * ***Resources:***
+      * Example to use as a reference for api: https://kornia.readthedocs.io/en/latest/contrib.html#face-detection
+    * ***Skills Required:***
+      * Knowledge of state of the art for object detection in industry
+      * Access to GPU to train and run benchmarks
+      * Experience in user API design
+    * ***Possible Mentors:*** [ João Gustavo A. Amorim ](https://github.com/johnnv1)
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
 
 ## How do I pass the GSoC evaluations ?
 
