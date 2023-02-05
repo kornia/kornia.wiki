@@ -118,6 +118,25 @@ For the most operations, though, it is possible to write a custom implementation
     * ***Duration:*** 175 hours
 
 
+6. #### _IDEA:_ Support to torchdynamo and Triton
+    * ***Description:*** Replace in kornia the support of torchscript by torchdynamo to make the library faster in production environments. Learn more: https://github.com/kornia/kornia/issues/2200
+    * ***Expected Outcomes:***
+      * Full support of torchdynamo without changing the api of existing functions
+      * Propose some algorithms to be implemented in Triton, e.g bilateral filer, connected components, etc
+      * Run benchmarks, write blog post and tutorials
+    * ***Resources:***
+      * https://github.com/kornia/kornia-benchmark/tree/master/dynamo
+      * https://github.com/pytorch/torchdynamo
+      * https://openai.com/blog/triton/
+    * ***Skills Required:***
+      * Knowledge of some PyTorch internals
+      * Knowledge of cuda programming with Triton
+      * Access to GPU to test and benchmark
+    * ***Possible Mentors:*** [ João Gustavo A. Amorim ](https://github.com/johnnv1), [Edgar](https://github.com/edgarriba)
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
+
 ## How do I pass the GSoC evaluations ?
 
 The program duration is ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
