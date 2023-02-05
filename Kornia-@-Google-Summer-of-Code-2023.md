@@ -71,6 +71,22 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
+3. #### _IDEA:_ Automatic Augmentations API
+    * ***Description:*** Starting from AutoAugment, automatic augmentation techniques have been proven to be effective across different application domains and tasks. However, most computer vision frameworks only support using the searched augmentation policies for ImageNet despite the differences across different datasets due to its high computational costs. Recent searching algorithms improved the search efficiency with differentiable augmentation techniques. Based on the nature of the differentiable data augmentation provided by Kornia, we aim at integrating multiple augmentation search frameworks to support searching for any given customised datasets. In general, this is a complete R&D project that performs different algorithm implementation and also benchmarking against the reported stats as in the paper.
+    * ***Expected Outcomes:***
+      * Multiple augmentation search algorithms implementation with elegance: Faster AutoAugment, AugNet, Augerino.
+       * Benchmark the implementation against the reported stats.
+    * ***Resources:***
+      * [moskomule/dda: Differentiable Data Augmentation Library (github.com)](https://github.com/moskomule/dda)
+      * [cedricrommel/augnet: Code of "Deep invariant networks with differentiable augmentation layers" (github.com)](https://github.com/cedricrommel/augnet)
+      * [g-benton/learning-invariances: Codebase for Learning Invariances in Neural Networks (github.com)](https://github.com/g-benton/learning-invariances)
+      *[[1911.06987] Faster AutoAugment: Learning Augmentation Strategies using Backpropagation (arxiv.org)](https://arxiv.org/abs/1911.06987)
+      * [[2202.02142] Deep invariant networks with differentiable augmentation layers (arxiv.org)](https://arxiv.org/abs/2202.02142)
+    * ***Skills Required:*** PyTorch and decent knowledge about computer vision and AutoAugment Family
+    * ***Possible Mentors:*** [Jian Shi](https://github.com/shijianjian), [Miquel A. Farre](https://www.linkedin.com/in/miquelangelfarre)
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
 
 ## How do I pass the GSoC evaluations ?
 
