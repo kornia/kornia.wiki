@@ -117,7 +117,6 @@ For the most operations, though, it is possible to write a custom implementation
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
-
 6. #### _IDEA:_ Support to torchdynamo and Triton
     * ***Description:*** Replace in kornia the support of torchscript by torchdynamo to make the library faster in production environments. Learn more: https://github.com/kornia/kornia/issues/2200
     * ***Expected Outcomes:***
@@ -136,6 +135,23 @@ For the most operations, though, it is possible to write a custom implementation
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
+7. #### _IDEA:_ Expand kornia io with Image, Video, Cameras api
+     * ***Description:*** We want to give more support image and video reading, and support to cameras via kornia rust project. Rust is a modern and safe language to get performant code and very user-friendly for Pythonists.
+    * ***Expected Outcomes:***
+      * Expanded python apis for image/video encoding and decoding.
+      * New api for Cameras, e.g Webcams or Oak-D (Stereo)
+      * Implement with Rust and exposed in Python support the DlPack protocol.
+    * ***Resources:***
+      * https://github.com/kornia/kornia-rs
+      * https://github.com/kornia/dlpack-rs
+      * https://github.com/kornia/kornia/tree/master/kornia/io
+    * ***Skills Required:***
+      * Knowledge of Rust and the PyO3 bindings library
+      * Knowledge about DlPack 
+      * Experience with camera drivers
+    * ***Possible Mentors:*** [Edgar](https://github.com/edgarriba)
+    * ***Difficulty:*** Medium/Difficult
+    * ***Duration:*** 175 hours
 
 ## How do I pass the GSoC evaluations ?
 
@@ -151,5 +167,5 @@ The program duration is ~2months; we will be flexible but there are some major [
 The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2023
 
 - [x] **Org Applications Open** - [ January 23, 2023 ] :clapper: :heavy_check_mark:
-- [ ] **Org Application Deadline** - [ February 07 2023 ] :date: 
+- [x] **Org Application Deadline** - [ February 07 2023 ] :date: 
 - [ ] **Org Notification Date** - [ February 21, 2023 ] :pray:
