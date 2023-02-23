@@ -2,6 +2,12 @@
 
 ![Google Summer of Code](http://drive.google.com/uc?export=view&id=1jVgPJ9qED-3syWATRJ04ZbPmpeN30-uf)
 
+## **NOTE**
+
+### We have been rejected as mentoring org (again)
+### We still encourage people to reach us and work on this projects by contacting us in slack but we do not have budget to pay anyone.
+### The Kornia team will work on this projects during the summer, feel free to join and help us.
+
 # Table of Contents  
 
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
@@ -173,4 +179,4 @@ The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2023
 
 - [x] **Org Applications Open** - [ January 23, 2023 ] :clapper: :heavy_check_mark:
 - [x] **Org Application Deadline** - [ February 07 2023 ] :date: 
-- [ ] **Org Notification Date** - [ February 21, 2023 ] :pray:
+- [ ] **Org Notification Date** - [ February 21, 2023 ] :pray:** WE ARE OUT :(**
