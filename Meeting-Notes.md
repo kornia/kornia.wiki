@@ -3,18 +3,21 @@
 * Dmytro Mishkin
 * Jian Shi
 * Luis Ferraz
-* Long
+* João Amorim
+* Christie Jacob
 
 Sometimes:
   * Gary Bradski
   * Stefano Fabri
   * Ethan
-  * Anguelos
+  * Angelos
+  * Long
 
 ### Schedule
-* Meets every two Thursdays at 3pm Central European Time (CET) via Hangouts.
+* Meets every first Friday of the month, Central European Time (CET) via Hangouts.
 
 ### Notes
+* [2024](https://github.com/kornia/kornia/wiki/2024)
 * [2022](https://github.com/kornia/kornia/wiki/2022)
 * [2021](https://github.com/kornia/kornia/wiki/2021)
 * [2020](https://github.com/kornia/kornia/wiki/2020)
