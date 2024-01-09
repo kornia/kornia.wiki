@@ -1,5 +1,4 @@
 * [Home](https://github.com/arraiyopensource/kornia/wiki)
-  * [Kornia Planet](https://github.com/arraiyopensource/kornia/wiki/kornia-planet)
   * [Meeting Notes](https://github.com/arraiyopensource/kornia/wiki/Meeting-Notes)
     * [2024](https://github.com/arraiyopensource/kornia/wiki/2024)
     * [2022](https://github.com/arraiyopensource/kornia/wiki/2022)
