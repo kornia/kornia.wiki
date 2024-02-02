@@ -7,4 +7,4 @@
     * [2019](https://github.com/kornia/kornia/wiki/2019)
   * [Google Summer of Code 2021](https://github.com/kornia/kornia/wiki/Google-Summer-of-Code-@-Kornia)
   * [Google Summer of Code 2023](https://github.com/kornia/kornia/wiki/Kornia-@-Google-Summer-of-Code-2023)
-  * [Google Summer of Code 2023](https://github.com/kornia/kornia/wiki/Kornia-@-Google-Summer-of-Code-2024)
+  * [Google Summer of Code 2024](https://github.com/kornia/kornia/wiki/Kornia-@-Google-Summer-of-Code-2024)
