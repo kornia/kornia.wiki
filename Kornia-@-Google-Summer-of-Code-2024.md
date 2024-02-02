@@ -7,16 +7,15 @@
 - [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
 - [How to apply ?](#how-to-apply-) :student:
 - [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
-  - [Improve documentation and tutorials website](#idea-improve-documentation-tutorials-website)
-  - [Kornia Rust: io with Image, Video, Cameras api](#idea-expand-kornia-io-with-image-video-cameras-api)
 - [Timeline](#timeline) :calendar: 
 - [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-) :rocket:
 
 ## What is Google Summer of Code
 
-![Google Summer of Code](http://drive.google.com/uc?export=view&id=1yo95UpVhn1hGnw0vX1hKOgFaUFoDpx9X)
 
-_more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2021Presentation.pdf
+[Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.](https://summerofcode.withgoogle.com/)
+
+_more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-2024-mentor-organization-applications-now-open.html
 
 ## How to apply ?
 
@@ -42,41 +41,92 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/downloads/
  - If you are not notified by Google; you are not in.
  - Read the GSoC student [**GUIDELINES**](https://google.github.io/gsocguides/student/) & [**FAQ**](https://developers.google.com/open-source/gsoc/faq)
 
-## Project Ideas List
+## Kornia Project Ideas List
 
-1. #### _IDEA:_ Improve documentation, tutorials website
-    * ***Description:*** Review the documentation and the tutorials website. Re-organise existing tutorials, create new examples, improve testing on the tutorials, better link between functions and examples, benchmarks, etc.
+1. #### _IDEA:_ Interactive documentation and examples
+    * ***Description:*** Kornia has more than 700 ops, and we would like to improve the documentation for the computer vision and artificial intelligence community. As a computer vision-oriented library, an interactive interface further allows users to understand the outcome of each transformation and neural network quickly. To do this, we will need to rewrite the description of some ops, improve the general organization of the website, and add new features to the documentation and tutorials website such as: Adding dynamic examples (and plots) and ops results; Adding GitHub discussion integration; This project involves: 1) Improve general documentation and tutorial texts and organization; 2) Create Gradio-based demos for the image transformation method, then embed them into the documentation and tutorials; 3) Create Gradio-based demos for neural network models in the library, then embed it into the documentation and tutorials; 4) [Optional] Adding dynamic/interactive plots support on sphinx documentation using Plotly API.
     * ***Expected Outcomes:***
-      * A new reformatted website for tutorials and examples.
-      * Proper benchmarking suite.
-    * ***Resources:***
-      * https://github.com/kornia/kornia-examples
-      * https://github.com/kornia/tutorials
-      * https://github.com/kornia/kornia-benchmark
-    * ***Skills Required:*** PyTorch and basic knowledge about computer vision and Kornia
-    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng.
+      * A series of patches with improvements for improved documentation writing, organization, and UI/UX for the [kornia](https://github.com/kornia/kornia) repository.
+      * Add support to GH discussions on the documentation website.
+      * Add support for dynamic examples or plots instead of static images on the documentation.
+    * ***Resources:*** [Kornia documentation](https://kornia.readthedocs.io/en/latest/); [Kornia tutorials](https://kornia.github.io/tutorials/); [Kornia HF spaces](https://huggingface.co/kornia); [Dynamic docs issue](https://github.com/kornia/kornia/issues/2718); [gh-docs integration issue](https://github.com/kornia/kornia/issues/2717).
+    * ***Skills Required:***
+      * Python (Intermediary) - To use Kornia, and be able to work with sphinx.
+      * Web development (basics) - HTML, CSS, JS - To improve the documentation website.
+      * Computer vision (basics) - to improve the organization of the documentation, as well as its content
+      * Writing (Intermediary) - to write well and produce engaging written material. With the ability to construct grammatically correct and easy-to-read sentences and choose the appropriate wording for each concept.
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Christie Jacob](https://github.com/cjpurackal); [Dmytro Mishkin](https://github.com/ducha-aiki); [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1); [Luis Ferraz](https://github.com/lferraz).
     * ***Difficulty:*** Easy
     * ***Duration:*** 175 hours
 
-2. #### _IDEA:_ Expand kornia io with Image, Video, Cameras api
+1. #### _IDEA:_ Face and people detection
+    * ***Description:*** Kornia already has an efficient face detection API, but the model used is outdated and could be updated to improve performance and accuracy. Kornia also lacks an easy-to-use API for people detection, we would like a model to be selected for this task. The model should be as lightweight as possible as well as providing good accuracy. This project involves 1) Research for state-of-the-art models for people detection and face detection, being lightweight with good accuracy, and task-specific models; 2) Implementing the face detection model and updating the existing face-detection high-level API; 3) Implementing the people detection model; 4) Implement a high-level easy to use API for people detection; 5) [Optional] create and provide benchmarks for these high-level API’s.
+    * ***Expected Outcomes:***
+      * Research and implement/adapt a newer model for Face detection, providing a better accuracy model and/or better performance. 
+      * Update tutorial and documentation example using the new Face detection API; and a New tutorial/documentation example for the people detection API
+    * ***Resources:*** [Kornia](https://github.com/kornia/kornia); [Face detection tutorial](https://kornia.github.io/tutorials/nbs/face_detection.html); [Face detection example](https://kornia.readthedocs.io/en/latest/applications/face_detection.html).
+    * ***Skills Required:***
+      * Python+Pytorch (intermediary-advanced) - To write the models and the high-level APIs
+      * Computer vision and Machine learning(intermediary) - to research and implement the models.
+    * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal); [João Amorim](https://github.com/johnnv1).
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
+
+1. #### _IDEA:_ Add object detection and instance segmentation support to Kornia
+    * ***Description:*** Object detection and instance segmentation are fundamental tasks in computer vision. Instead of batched tensors, those tasks input a list of tensors for processing. This project first adds **support for list-based image augmentation pipelines** to Kornia, then implements example training and inference code for object detection models (e.g. RCNN) and instance segmentation models (e.g. Mask-RCNN). Optionally, a test-time augmentation container is also included.
+    * ***Expected Outcomes:***
+      * A series of patches on the core project implementing list-based image augmentation, along with training and inference pipelines. Well documented for ease of users.
+      * Update the Kornia augmentation and training tutorials with these new features.
+    * ***Resources:*** [Kornia](https://github.com/kornia/kornia); [Implementation init](https://github.com/kornia/kornia/pull/2740).
+    * ***Skills Required:***
+      * Python+Pytorch (intermediary)
+      * Computer vision and Deep learning(intermediary)
+    * ***Possible Mentors:*** [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
+1. #### _IDEA:_ Expand kornia io with Image, Video, Cameras api
      * ***Description:*** We want to give more support image and video reading, and support to cameras via kornia rust project. Rust is a modern and safe language to get performant code and very user-friendly for Pythonists.
     * ***Expected Outcomes:***
       * Expanded python apis for image/video encoding and decoding.
       * New api for Cameras, e.g Webcams or Oak-D (Stereo)
       * Implement with Rust and exposed in Python support the DlPack protocol.
-    * ***Resources:***
-      * https://github.com/kornia/kornia-rs
-      * https://github.com/kornia/dlpack-rs
-      * https://github.com/kornia/kornia/tree/master/kornia/io
+    * ***Resources:*** [Rust kornia](https://github.com/kornia/kornia-rs); [rust dlpack](https://github.com/kornia/dlpack-rs); [Kornia IO](https://github.com/kornia/kornia/tree/master/kornia/io).
     * ***Skills Required:***
       * Knowledge of Rust and the PyO3 bindings library
       * Knowledge about DlPack 
       * Experience with camera drivers
     * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng, Inc.
-    * ***Difficulty:*** Medium/Difficult
-    * ***Duration:*** 175 hours
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
 
-## How do I pass the GSoC evaluations ?
+1. #### _IDEA:_ Kornia multi-backend using Keras 3.0
+    * ***Description:*** Since its creation, Kornia has only had PyTorch as its backend. With Keras 3.0, we have the possibility of supporting either JAX, TensorFlow, and also Pytorch. This project would aim to check the feasibility of using Keras on top of Kornia, by: 1) Migrating basic functions, like color space conversion, image resize, and image crop, among others; 2) Creating a test suite and ensuring functionality in all frameworks; 3) [Optional] Migrate a more complex neural network model.
+    * ***Expected Outcomes:***
+      * A side Kornia project keras-based, well documented, and with a test suite for all the backends
+      * A document and/or YouTube video showing how to migrate the main Kornia  to a Keras-based project
+    * ***Resources:*** [Project POC](https://github.com/kornia/kornia/tree/keras-core); [Grayscale implementation v0](https://github.com/kornia/kornia/pull/2566); [Test suite example v0](https://github.com/kornia/kornia/pull/2505); [Test suite v0](https://github.com/kornia/kornia/pull/2549)
+    * ***Skills Required:***
+      * Python (advanced) - To write the Kornia functions to be keras-based.
+      * Computer vision (intermediary) - to understand the algorithms, and be able to rewrite them to be keras-based
+      * Pytorch and Keras (intermediary/advanced) - to migrate the current Kornia (pytorch-based) to be based on Keras 3.0
+      * Pytest/testing (intermediary) - set up a testing suite reliable. A good test base is excellent and important for a project to be reliable.
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
+
+1. #### _IDEA:_ Add point cloud modality support to Kornia
+    * ***Description:*** Point cloud is one of the dominant data in the world of 3D. We would like to have further support for point cloud augmentation and model training/inference abilities. Different from image augmentations, point cloud augmentations involve a scene-based method that transforms the whole point clouds and an object-based method that transforms the individual object as per the provided ground truth information. Before that, a proper point cloud data structure needs to be designed to fit most scenarios.
+    * ***Expected Outcomes:***
+      * Implement a point cloud data structure, and the scene-based and object-based transformation/augmentation methods. Those augmentations can plug and play for classical point cloud deep learning models.
+      * A tutorial and/or YouTube video showing the augmentation methods.
+    * ***Skills Required:*** Computer vision; Deep learning; Point cloud deep learning models; Python; Pytorch;
+    * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal); [Dmytro Mishkin](https://github.com/ducha-aiki); [Jian Shi](https://github.com/shijianjian);
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
+
+## How do I pass the GSoC evaluations?
 
 The program duration is ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
 
