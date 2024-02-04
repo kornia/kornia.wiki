@@ -137,7 +137,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Computer vision (intermediary) - to understand the algorithms, and be able to rewrite them to be keras-based
       * Pytorch and Keras (intermediary/advanced) - to migrate the current Kornia (pytorch-based) to be based on Keras 3.0
       * Pytest/testing (intermediary) - set up a testing suite reliable. A good test base is excellent and important for a project to be reliable.
-    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Eduard Trulls](https://github.com/etrulls); [Dmytro Mishkin](https://github.com/ducha-aiki); [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
