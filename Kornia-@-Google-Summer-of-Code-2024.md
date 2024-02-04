@@ -85,7 +85,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * [Optional] A tutorial showing how to finetune the people and/or face detection models.
     * ***Resources:*** [Kornia](https://github.com/kornia/kornia); [Face detection tutorial](https://kornia.github.io/tutorials/nbs/face_detection.html); [Face detection example](https://kornia.readthedocs.io/en/latest/applications/face_detection.html).
     * ***Skills Required:***
-      * Python+Pytorch (intermediary-advanced) - To write the models and the high-level APIs
+      * Python+Pytorch (intermediary) - To write the models and the high-level APIs
       * Computer vision and Machine learning(intermediary) - to research and implement the models.
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal); [João Amorim](https://github.com/johnnv1).
     * ***Difficulty:*** Medium
