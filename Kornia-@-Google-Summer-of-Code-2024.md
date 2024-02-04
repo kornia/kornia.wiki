@@ -86,18 +86,24 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Difficulty:*** Medium
     * ***Duration:*** 175 hours
 
-1. #### _IDEA:_ Expand kornia io with Image, Video, Cameras api
-     * ***Description:*** We want to give more support image and video reading, and support to cameras via kornia rust project. Rust is a modern and safe language to get performant code and very user-friendly for Pythonists.
+1. #### _IDEA:_ Expand low-level Kornia Rust library
+     * ***Description:*** The original Kornia library with Pytorch library has been useful for a long time for research and prototyping purposes. However, to build real-time and secure applications in production environments sometimes Python is not enough e.g agtech or space industries. For this reason, we started an alternative project written in Rust – [kornia-rs](https://github.com/kornia/kornia-rs) to fill the gap in production environments and make full use of compiled languages and Rust’s safe features set. Rust is a slowly growing technology across different areas and now starting to emerge in the AI and ML fields.
+          * This project involves expanding the functionality of the Kornia Rust library in terms of the needed low-level functionality for computer vision and AI practitioners mainly the Rust [ndarray](https://docs.rs/ndarray/latest/ndarray/) crate as multidimensional/tensor backend.
+          * Improve the `Image` API and io interfaces to support more image and video format and Camera streaming pipelines.
+          * Help to expand the Python bindings integrating with the original Kornia library and perform benchmarking with existing Rust and Python libraries.
     * ***Expected Outcomes:***
-      * Expanded python apis for image/video encoding and decoding.
-      * New api for Cameras, e.g Webcams or Oak-D (Stereo)
-      * Implement with Rust and exposed in Python support the DlPack protocol.
-    * ***Resources:*** [Rust kornia](https://github.com/kornia/kornia-rs); [rust dlpack](https://github.com/kornia/dlpack-rs); [Kornia IO](https://github.com/kornia/kornia/tree/master/kornia/io).
+      * Weekly deliverables of pull requests including small functionalities with unittest, doctests, and benchmarks (includes exploration of [Candle](https://github.com/huggingface/candle) tensor library from Huggin Face)
+      * Sets of small examples showing integration also with [Rerun](https://github.com/rerun-io/rerun)
+      * Python bindings of the implemented functionality via PyO3
+      * Optional, integration with [sophus-rs](https://github.com/farm-ng/sophus-rs) to support camera calibration routines.
+    * ***Resources:*** [Rust kornia](https://github.com/kornia/kornia-rs); [rust ndarray](https://docs.rs/ndarray/latest/ndarray/); [Kornia IO](https://github.com/kornia/kornia/tree/master/kornia/io).
     * ***Skills Required:***
       * Knowledge of Rust and the PyO3 bindings library
-      * Knowledge about DlPack 
-      * Experience with camera drivers
-    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng, Inc.
+      * Knowledge of the [ndarray](https://docs.rs/ndarray/latest/ndarray/) crate for multidimensional array manipulation (and tokio for parallelization)
+      * Knowledge of low-level computer vision, image processing, and machine learning.
+      * Optional, experience with SIMD instructions.
+      * Optional, experience with image codecs and camera drivers
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng, Inc; Hauke S. / S. Lovegrove.
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
