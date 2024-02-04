@@ -59,6 +59,24 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Difficulty:*** Easy
     * ***Duration:*** 175 hours
 
+1. #### _IDEA:_ Extend kornia pre-trained models to monocular depth estimation and optical flow
+    * ***Description:*** Kornia is a powerful library that provides state-of-the-art methods for numerous computer vision tasks. This project aims to broaden its application by integrating pre-trained models for monocular depth estimation and optical flow, which are crucial for understanding scene geometry and motion in various applications such as autonomous driving, augmented reality, and video analysis. This project involves: 1) Researching and selecting state-of-the-art models for monocular depth estimation and optical flow that can be integrated into Kornia; 2) Implementing these models in PyTorch, ensuring they are compatible with Kornia's design and architecture; 3) Developing a comprehensive suite of tests to verify the accuracy and performance of the implemented models across various datasets; 4) Creating detailed documentation and tutorials to assist users in utilizing these new features effectively.
+
+    * ***Expected Outcomes:***
+      * Integration of at least two state-of-the-art models for monocular depth estimation and optical flow into the Kornia library.
+      * A robust set of tests ensuring the models' performance and reliability.
+      * Extensive documentation and tutorials for users to easily adopt these new features.
+      * Demonstration of the models' capabilities through real-world applications or datasets.
+    * ***Resources:*** [Kornia documentation](https://kornia.readthedocs.io/en/latest/); [Kornia tutorials](https://kornia.github.io/tutorials/); [Pytorch Documentation](https://pytorch.org/docs/stable/index.html); Research papers on the latest monocular depth estimation and optical flow models.
+    * ***Skills Required:***
+      * Python (basic) - for implementing and integrating models into the Kornia library.
+      * PyTorch (basic) - for model development and understanding of deep learning workflows.
+      * Computer vision (advances) - for a deep understanding of depth estimation and optical flow algorithms.
+      * Documentation and tutorial creation (intermediary) - for creating clear, instructive content for users.
+    * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki); [Eduard Trulls](https://github.com/etrulls).
+    * ***Difficulty:*** Medium
+    * ***Duration:*** 175 hours
+
 1. #### _IDEA:_ Face and people detection
     * ***Description:*** Kornia already has an efficient face detection API, but the model used is outdated and could be updated to improve performance and accuracy. Kornia also lacks an easy-to-use API for people detection, we would like a model to be selected for this task. The model should be as lightweight as possible as well as providing good accuracy. This project involves 1) Research for state-of-the-art models for people detection and face detection, being lightweight with good accuracy, and task-specific models; 2) Implementing the face detection model and updating the existing face-detection high-level API; 3) Implementing the people detection model; 4) Implement a high-level easy to use API for people detection; 5) [Optional] create and provide benchmarks for these high-level API’s.
     * ***Expected Outcomes:***
