@@ -64,6 +64,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Expected Outcomes:***
       * Research and implement/adapt a newer model for Face detection, providing a better accuracy model and/or better performance. 
       * Update tutorial and documentation example using the new Face detection API; and a New tutorial/documentation example for the people detection API
+      * [Optional] A tutorial showing how to finetune the people and/or face detection models.
     * ***Resources:*** [Kornia](https://github.com/kornia/kornia); [Face detection tutorial](https://kornia.github.io/tutorials/nbs/face_detection.html); [Face detection example](https://kornia.readthedocs.io/en/latest/applications/face_detection.html).
     * ***Skills Required:***
       * Python+Pytorch (intermediary-advanced) - To write the models and the high-level APIs
@@ -128,6 +129,24 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Implement a point cloud data structure, and the scene-based and object-based transformation/augmentation methods. Those augmentations can plug and play for classical point cloud deep learning models.
       * A tutorial and/or YouTube video showing the augmentation methods.
     * ***Skills Required:*** Computer vision; Deep learning; Point cloud deep learning models; Python; Pytorch;
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Christie Jacob](https://github.com/cjpurackal); [Dmytro Mishkin](https://github.com/ducha-aiki).
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
+
+
+1. #### _IDEA:_ Monocular Visual Odometry
+    * ***Description:*** This project aims to develop a streamlined monocular visual odometry system leveraging Kornia's feature detection and matching API (`kornia.feature`), pose representations (`kornia.geometry.liegroups`), camera operations (`kornia.geometry.camera`) and the non-linear optimization module (`kornia.optim`). As `kornia.optim` is currently under active development by our core developers and may not be present in the main Kornia repository, the participant will have a unique opportunity to contribute to its development and integration. The participant may use concepts from [ORB-SLAM](https://arxiv.org/abs/1502.00956) for reference.
+    * ***Expected Outcomes:***
+      * Research and implement a functional visual odometry method capable of processing the [KITTI dataset](https://www.cvlibs.net/datasets/kitti/).
+      * Visualization of odometry results with [rerun](https://github.com/rerun-io/rerun) for clear and interactive presentation of outcomes.
+      * Contribution to the development of the `kornia.optim` module with some method for non-linear optimization e.g GaussNewton or Levenberg-Marquardt, enhancing Kornia's toolkit for computer vision applications and camera calibration.
+
+    * ***Skills Required:***
+      * Understanding of SLAM (Simultaneous Localization and Mapping) principles.
+      * Proficiency in multi-view geometry concepts.
+      * Experience with non-linear optimization techniques.
+      * Familiarity with PyTorch and the Kornia library is advantageous but not required.
+
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal); [Dmytro Mishkin](https://github.com/ducha-aiki); [Jian Shi](https://github.com/shijianjian);
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
