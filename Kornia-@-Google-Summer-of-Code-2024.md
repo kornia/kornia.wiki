@@ -180,7 +180,7 @@ The program duration is ~2months; we will be flexible but there are some major [
 
 ## Timeline
 
-The Full Program Timeline: https://summerofcode.withgoogle.com/programs/20234
+The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2024
 
 - [ ] **Org Applications Open** - [ January 22, 2024 ] :clapper: :heavy_check_mark:
 - [ ] **Org Application Deadline** - [ February 07 2024 ] :date: 
