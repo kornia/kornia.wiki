@@ -74,7 +74,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Computer vision (advances) - for a deep understanding of depth estimation and optical flow algorithms.
       * Documentation and tutorial creation (intermediary) - for creating clear, instructive content for users.
     * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki); [Eduard Trulls](https://github.com/etrulls).
-    * ***Difficulty:*** Medium
+    * ***Difficulty:*** Intermediate
     * ***Duration:*** 175 hours
 
 1. #### _IDEA:_ Face and people detection
@@ -88,7 +88,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Python+Pytorch (intermediary) - To write the models and the high-level APIs
       * Computer vision and Machine learning(intermediary) - to research and implement the models.
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal); [João Amorim](https://github.com/johnnv1).
-    * ***Difficulty:*** Medium
+    * ***Difficulty:*** Intermediate
     * ***Duration:*** 175 hours
 
 
@@ -102,7 +102,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Python+Pytorch (intermediary)
       * Computer vision and Deep learning(intermediary)
     * ***Possible Mentors:*** [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
-    * ***Difficulty:*** Medium
+    * ***Difficulty:*** Intermediate
     * ***Duration:*** 175 hours
 
 1. #### _IDEA:_ Expand low-level Kornia Rust library
