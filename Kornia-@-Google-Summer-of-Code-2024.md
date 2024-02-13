@@ -55,6 +55,8 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 7. [Add Point Cloud modality support and augmentations](#idea-add-point-cloud-modality-support-to-kornia)
 8. [Monocular Visual Odometry](#idea-monocular-visual-odometry)
 
+** _projects ideas are ordered by soft priority_
+
 ### Projects
 
 1. #### _IDEA:_ Expand low-level Kornia Rust library
