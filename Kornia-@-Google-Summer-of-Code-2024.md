@@ -80,7 +80,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Duration:*** 350 hours
 
 1. #### _IDEA:_ Support multi-backend using Keras 3.0
-    * ***Description:*** Since its creation, Kornia has only had PyTorch as its backend. With Keras 3.0, we have the possibility of supporting either JAX, TensorFlow, and also Pytorch. This project would aim to check the feasibility of using Keras on top of Kornia, by: 1) Migrating basic functions, like color space conversion, image resize, and image crop, among others; 2) Creating a test suite and ensuring functionality in all frameworks; 3) [Optional] Migrate a more complex neural network model.
+    * ***Description:*** Since its creation, Kornia has only had PyTorch as its backend. With Keras 3.0, we have the possibility of supporting either JAX, TensorFlow. This project would aim to check the feasibility of using Keras on top of Kornia, by: 1) Migrating basic functions, like color space conversion, image resize, and image crop, among others; 2) Creating a test suite and ensuring functionality in all frameworks; 3) [Optional] Migrate a more complex neural network model.
     * ***Expected Outcomes:***
       * A side Kornia project keras-based, well documented, and with a test suite for all the backends
       * A document and/or YouTube video showing how to migrate the main Kornia  to a Keras-based project
@@ -149,7 +149,6 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
       * Update the Kornia augmentation and training tutorials with these new features.
     * ***Resources:*** [Kornia](https://github.com/kornia/kornia); [Implementation init](https://github.com/kornia/kornia/pull/2740).
     * ***Skills Required:***
-      * Python+Pytorch (intermediary)
       * Computer vision and Deep learning(intermediary)
     * ***Possible Mentors:*** [Jian Shi](https://github.com/shijianjian); [João Amorim](https://github.com/johnnv1).
     * ***Difficulty:*** Intermediate
@@ -160,7 +159,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Expected Outcomes:***
       * Implement a point cloud data structure, and the scene-based and object-based transformation/augmentation methods. Those augmentations can plug and play for classical point cloud deep learning models.
       * A tutorial and/or YouTube video showing the augmentation methods.
-    * ***Skills Required:*** Computer vision; Deep learning; Point cloud deep learning models; Python; Pytorch;
+    * ***Skills Required:*** Computer vision; Deep learning; Point cloud deep learning models; Python;
     * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba), Farm-ng; [Christie Jacob](https://github.com/cjpurackal); [Dmytro Mishkin](https://github.com/ducha-aiki).
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
