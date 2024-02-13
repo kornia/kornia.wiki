@@ -60,11 +60,10 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 ### Projects
 
 1. #### _IDEA:_ Expand low-level Kornia Rust library
-     * ***Description:*** The original Kornia library with Pytorch library has been useful for a long time for research and prototyping purposes. However, to build real-time and secure applications in production environments sometimes Python is not enough e.g agtech or space industries. For this reason, we started an alternative project written in Rust – [kornia-rs](https://github.com/kornia/kornia-rs) to fill the gap in production environments and make full use of compiled languages and Rust’s safe features set. Rust is a slowly growing technology across different areas and now starting to emerge in the AI and ML fields.
-          * This project involves expanding the functionality of the Kornia Rust library in terms of the needed low-level functionality for computer vision and AI practitioners mainly the Rust [ndarray](https://docs.rs/ndarray/latest/ndarray/) crate as multidimensional/tensor backend.
-          * Improve the `Image` API and io interfaces to support more image and video format and Camera streaming pipelines.
-          * Help to expand the Python bindings integrating with the original Kornia library and perform benchmarking with existing Rust and Python libraries.
+     * ***Description:*** The Kornia library has long served as a valuable tool for research and prototyping. However, when it comes to creating applications that are both real-time and secure, especially in sectors like agricultural technology and space, Python often falls short. To address this, we started a re-implementation written in Rust (via [ndarray](https://docs.rs/ndarray/latest/ndarray/)) – [kornia-rs](https://docs.rs/kornia-rs/0.0.1/kornia_rs/). This version aims to enhance safety in production environments and offer greater framework neutrality. Rust's gradual expansion into various domains, including the AI and ML sectors, makes this a timely development.
     * ***Expected Outcomes:***
+      * Enhance the Kornia Rust library by adding essential low-level features tailored for computer vision and AI professionals, primarily focusing on the Rust [ndarray](https://docs.rs/ndarray/latest/ndarray/) crate for multidimensional/tensor operations.
+      * Improve the `Image` API and io interfaces to support more image and video format and Camera streaming pipelines.
       * Weekly deliverables of pull requests including small functionalities with unittest, doctests, and benchmarks (includes exploration of [Candle](https://github.com/huggingface/candle) tensor library from Huggin Face)
       * Sets of small examples showing integration also with [Rerun](https://github.com/rerun-io/rerun)
       * Python bindings of the implemented functionality via PyO3
