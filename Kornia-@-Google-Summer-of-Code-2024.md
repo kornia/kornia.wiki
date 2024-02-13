@@ -1,6 +1,6 @@
 # Welcome to the [Google Summer of Code 2024](https://summerofcode.withgoogle.com) @ `Kornia`
 
-![Google Summer of Code](http://drive.google.com/uc?export=view&id=1r884M_J_XDnPoCQOrOrjmuAMPeqDmdY2)
+![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2024_banner.png)
 
 # Table of Contents  
 
