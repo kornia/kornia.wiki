@@ -45,6 +45,19 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 
 ## Kornia Project Ideas List
 
+### Projects Index
+
+1. [Expand low-level Kornia Rust library](#idea-expand-low-level-kornia-rust-library)
+2. [Support multi-backend using Keras 3.0](#idea-support-multi-backend-using-keras-30)
+3. [Interactive Documentation and Examples](#idea-interactive-documentation-and-examples)
+4. [Update Face and People Detection models](#idea-update-face-and-people-detection-models)
+5. [Models for Monocular Depth Estimation and Optical Flow](#idea-models-for-monocular-depth-estimation-and-optical-flow)
+6. [Object Detection and Instance Segmentation support](#idea-object-detection-and-instance-segmentation-support-to)
+7. [Add Point Cloud modality support and augmentations](#idea-add-point-cloud-modality-support-to-kornia)
+8. [Implement Monocular Visual Odometry](#idea-monocular-visual-odometry)
+
+### Projects
+
 1. #### _IDEA:_ Interactive documentation and examples
     * ***Description:*** Kornia has more than 700 ops, and we would like to improve the documentation for the computer vision and artificial intelligence community. As a computer vision-oriented library, an interactive interface further allows users to understand the outcome of each transformation and neural network quickly. To do this, we will need to rewrite the description of some ops, improve the general organization of the website, and add new features to the documentation and tutorials website such as: Adding dynamic examples (and plots) and ops results; Adding GitHub discussion integration; This project involves: 1) Improve general documentation and tutorial texts and organization; 2) Create Gradio-based demos for the image transformation method; 3) Create Gradio-based demos for neural network models in the library; 4) Deploy the Gradio-based demos on [Hugging Face spaces,](https://huggingface.co/spaces) then embed them into the documentation and tutorials website;  5) [Optional] Adding dynamic/interactive plots support on sphinx documentation using Plotly API; 6) [Optional] Integrate an additional search plugin assistant on Kornia documentation with integration with Bard/Gemini.
     * ***Expected Outcomes:***
