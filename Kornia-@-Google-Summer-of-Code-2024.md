@@ -1,14 +1,16 @@
 # Welcome to the [Google Summer of Code 2024](https://summerofcode.withgoogle.com) @ `Kornia`
 
+## :woman_technologist: [GO TO Ideas List](#kornia-project-ideas-list)
+
 ![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2024_banner.png)
 
 # Table of Contents  
 
-- [What is Google Summer of Code](#What-is-Google-Summer-of-Code) :sun_with_face: :woman_technologist:
+- [What is Google Summer of Code](#what-is-google-summer-of-code) :sun_with_face: :woman_technologist:
 - [How to apply ?](#how-to-apply-) :student:
-- [Project Ideas List](#Project-Ideas-List) :bulb: :bulb:
+- [Project Ideas List](#kornia-project-ideas-list) :bulb: :bulb:
 - [Timeline](#timeline) :calendar: 
-- [How do I pass the GSoC evaluations ?](#How-do-I-pass-the-GSoC-evaluations-) :rocket:
+- [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations) :rocket:
 
 ## What is Google Summer of Code
 
@@ -182,6 +184,6 @@ The program duration is ~2months; we will be flexible but there are some major [
 
 The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2024
 
-- [ ] **Org Applications Open** - [ January 22, 2024 ] :clapper: :heavy_check_mark:
-- [ ] **Org Application Deadline** - [ February 07 2024 ] :date: 
+- [x] **Org Applications Open** - [ January 22, 2024 ] :clapper: :heavy_check_mark:
+- [x] **Org Application Deadline** - [ February 07 2024 ] :date: 
 - [ ] **Org Notification Date** - [ February 21, 2024 ] :pray:
