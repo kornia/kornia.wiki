@@ -51,8 +51,8 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 3. [Interactive Documentation and Examples](#idea-interactive-documentation-and-examples)
 4. [Update Face and People Detection models](#idea-update-face-and-people-detection-models)
 5. [Models for Monocular Depth Estimation and Optical Flow](#idea-models-for-monocular-depth-estimation-and-optical-flow)
-6. [Object Detection and Instance Segmentation support](#idea-object-detection-and-instance-segmentation-support-to)
-7. [Add Point Cloud modality support and augmentations](#idea-add-point-cloud-modality-support-to-kornia)
+6. [Object Detection and Instance Segmentation support](#idea-object-detection-and-instance-segmentation-support)
+7. [Add Point Cloud modality support and augmentations](#idea-add-point-cloud-modality-support-and-augmentations)
 8. [Monocular Visual Odometry](#idea-monocular-visual-odometry)
 
 ** _projects ideas are ordered by soft priority_
